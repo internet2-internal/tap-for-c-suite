@@ -4,5 +4,5 @@
 #### Points to Highlight Up Front
 ** TBD
 
-#### Initial Discussions: https://docs.google.com/document/d/1zG8SEYCfr_oYPTABTJ-uFFssElNrN8ExOpV5i_CZCB8/edit 
+#### link:https://docs.google.com/document/d/1zG8SEYCfr_oYPTABTJ-uFFssElNrN8ExOpV5i_CZCB8/edit[Initial Discussions] 
 
