@@ -2,7 +2,7 @@
 ## Making the Case for Adopting IAM Solutions from TAP, in Whole or in Part
 
 #### Points to Highlight Up Front
-* 
+** 
 
 #### Initial Discussions: https://docs.google.com/document/d/1zG8SEYCfr_oYPTABTJ-uFFssElNrN8ExOpV5i_CZCB8/edit 
 
