@@ -1,4 +1,4 @@
-# tap-for-c-suite
+# TAP for C Suite
 ## Making the Case for Adopting IAM Solutions from TAP, in Whole or in Part
 
 #### Points to Highlight Up Front
